@@ -1,4 +1,9 @@
-#include "init.h"
+#include <stdio.h>
+#include "index_first_even.h"
+#include "index_last_odd.h"
+#include "sum_between_even_odd.h"
+#include "sum_before_even_and_after_odd.h"
+
 int main(){
 	int command;
 	int array_of_nums[100];
@@ -9,9 +14,9 @@ int main(){
 	while(i < 100 && scanf("%d", &array_of_nums[i]) == 1){
 		i++;
 		stop = getchar();
+		count++;
 		if(stop == '\n') break;
 		ungetc(stop, stdin);
-		count++;
 	}
 	switch(command){
 		case 0:

@@ -1,4 +1,4 @@
-#include "init.h"
+#include <stdio.h>
 int index_first_even(int arr[], int count){
 	int i = 0;
 	int first_even;
