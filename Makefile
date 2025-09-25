@@ -1,5 +1,5 @@
 all: index_first_even.o index_last_odd.o sum_between_even_odd.o sum_before_even_and_after_odd.o menu.o
-	gcc index_first_even.o index_last_odd.o sum_between_even_odd.o sum_before_even_and_after_odd.o menu.c
+	gcc index_first_even.o index_last_odd.o sum_between_even_odd.o sum_before_even_and_after_odd.o menu.o -o menu
 
 menu.o: menu.c
 	gcc -c menu.c
