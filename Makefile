@@ -1,8 +1,8 @@
-all: index_first_even.o index_last_odd.o sum_between_even_odd.o sum_before_even_and_after_odd.o UmarovLb1.o
-	gcc index_first_even.o index_last_odd.o sum_between_even_odd.o sum_before_even_and_after_odd.o UmarovLb1.c
+all: index_first_even.o index_last_odd.o sum_between_even_odd.o sum_before_even_and_after_odd.o menu.o
+	gcc index_first_even.o index_last_odd.o sum_between_even_odd.o sum_before_even_and_after_odd.o menu.c
 
-UmarovLb1.o: UmarovLb1.c
-	gcc -c UmarovLb1.c
+menu.o: menu.c
+	gcc -c menu.c
 
 index_first_even.o: index_first_even.c index_first_even.h
 	gcc -c index_first_even.c
